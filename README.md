@@ -45,7 +45,7 @@ Struktur tabel:
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/username/Sistem_CRUD.git
+git clone https://github.com/agustiandapadil-boop/Sistem_CRUD_bus.git
 2. Masuk ke Folder Project
 cd Sistem_CRUD
 
