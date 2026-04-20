@@ -47,7 +47,7 @@ Struktur tabel:
 ```bash
 git clone https://github.com/agustiandapadil-boop/Sistem_CRUD_bus.git
 2. Masuk ke Folder Project
-cd Sistem_CRUD
+cd Sistem_CRUD_bus
 
 3. Install Dependency
 composer install
